@@ -1,6 +1,6 @@
 # Kentaro Vadney: projects and work
 
-> The personal projects page of Kentaro Vadney (バドニー賢太郎), a software engineer. He is Head of Engineering at Veru365 (Founding Engineer from March 2026, Head of Engineering since July 2026). The page lists his live demos, agent tools, hardware projects, writing, ministry tools and work history. Every line on it comes from a project's own README or his resume.
+> The personal projects page of Kentaro Vadney (バドニー賢太郎), a software engineer. He is Head of Engineering at Veru365 (Founding Engineer from March 2026, Head of Engineering since July 2026). The page lists his live demos, agent tools, hardware projects, writing, Open Scripture Systems Bible tools, translation work, ministry and work history. Every line on it comes from a project's own README or his resume.
 
 The page is one static HTML file per language, with no tracking and no sign-up. English and Japanese carry the same content. His name in Japanese is written バドニー賢太郎.
 
@@ -15,9 +15,21 @@ The page is one static HTML file per language, with no tracking and no sign-up. 
 - [chapter-and-verse](https://open-scripture-systems.github.io/chapter-and-verse/): an agent that writes scripture study plans, and a verifier that checks every factual claim against a public-domain Bible index
 - [The Way](https://open-scripture-systems.github.io/the-way/): an open-source pixel art RPG that follows the disciples, played in the browser
 - [Verse Mastery, public edition](https://kvadney-insomniac.github.io/verse-mastery/): spaced-repetition Bible verse memorization with the public-domain King James text. A derived edition: the design and most of the code are not his
-- [Word of God Workshop (みことば工房)](https://open-scripture-systems.github.io/): a free, Japanese-first Bible study site with the Japanese Bible beside the Greek and Hebrew, word study and an interlinear reader. The Japanese to Greek word links are machine-drafted and labeled until people review them. No ads or tracking. A volunteer project, built outside work hours
-- [Japanese Freedom Bible review](https://open-scripture-systems.github.io/jpnm-review/): volunteer review, outside work hours, of AI-drafted, script-checked suggested corrections to the Japanese Freedom Bible (eBible.org, public domain draft) against the Robinson-Pierpont Greek. In November 2026 eBible's editor entered three of them into the master copy
 - [Student Job Toolkit](https://vadneyk.github.io/student-job-toolkit/): a free job-search kit for college students and new grads
+
+## Open Scripture Systems (volunteer, outside work hours; a volunteer group on GitHub, not a company)
+
+- [Open Scripture Systems](https://open-scripture-systems.github.io/): free and open Bible tools that began with Japanese, with no accounts, cookies or analytics
+- [Gospelingo](https://open-scripture-systems.github.io/learn/): a free language course that points to Jesus Christ, with reading units such as the Lord's Prayer, John 1 and Psalm 23 and spaced review. Beta, not yet checked by a native speaker
+- [Gospel Japanese](https://open-scripture-systems.github.io/gospel-japanese/): short daily lessons for a first conversation about Jesus with a Japanese friend. Beta
+- [Open Logos (みことば工房)](https://open-scripture-systems.github.io/workshop/): free Greek and Hebrew Bible study tools, formerly Word of God Workshop: Study Workspace, Interlinear Reader, Word Study, Hebrew Word Study, Passage Workbench, Verse Finder and more. A prototype. Not affiliated with Logos Bible Software or Faithlife
+
+## Translations
+
+- [Japanese Freedom Bible (JPNM), eBible.org](https://ebible.org/jpnm/): since November 2026 he reviews suggested corrections, machine-drafted and script-checked, against the Robinson-Pierpont Greek, under senior editor Michael Johnson. In November 2026 the editor entered three of them into the master copy. Review page: [Freedom Bible Review](https://open-scripture-systems.github.io/jpnm-review/). He reviews; he did not translate the Bible
+- The Gospel Experience, Japanese edition: putting an online Gospel Experience made by a member of his church into Japanese. Written materials translated, videos in progress
+- Kougo-yaku Japanese and Greek alignment: a machine draft of word links used in the Open Logos Study Workspace; only a small sample checked by a person
+- Dwight T. Uchida scrapbook, UC Berkeley Bancroft Library (2019 to 2021): translated part of a scrapbook by Japanese American internees, much of it in cursive kuzushi-ji
 
 ## Source code
 

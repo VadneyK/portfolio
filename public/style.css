@@ -149,6 +149,9 @@ h1 .ja { display: block; margin-top: 10px; font: 600 clamp(1.3rem, 2.6vw, 1.75re
 .item { padding: 22px 24px; }
 .item p { margin: 0; }
 .item p + p { margin-top: 8px; }
+.list .item.wide { grid-column: 1 / -1; }
+.item .tool-list { margin: 8px 0 0; padding-left: 1.2em; }
+.item .tool-list li + li { margin-top: 4px; }
 
 /* Work: a timeline with vermilion markers and mono dates */
 .jobs { list-style: none; padding: 0 0 0 30px; margin: 34px 0 0; border-left: 2px solid var(--line); max-width: 56rem; }
