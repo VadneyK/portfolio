@@ -1,9 +1,9 @@
 # portfolio
 
-Kentaro Vadney's projects and work: live demos, agent tools, hardware and 3D printing, writing, and work history.
+Kentaro Vadney's personal page: who he is, where he serves, Open Scripture Systems, translation work, the way of life he tries to keep, and a short pointer to LinkedIn and GitHub for work.
 A static page in `public/`, served by GitHub Pages at https://vadneyk.github.io/portfolio/ once the repo is public.
 
-Every line on the page comes from a project's own README or from the resume. Do not add a claim that is not in one of
+Every line on the page comes from a project's own page, his church roles as he listed them, or the resume. Do not add a claim that is not in one of
 those, and do not add contact details beyond the GitHub and LinkedIn links.
 
 ## Check and release
