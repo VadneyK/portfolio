@@ -54,5 +54,5 @@ ship: check
 	  echo "SHIPPED: $(LIVE) serves $$sha and passes the smoke test"; \
 	else \
 	  echo "SMOKE TEST FAILED: reverting $$sha on main"; \
-	  git revert --no-edit "$$sha" && git push origin main; exit 1; \
+	  git revert --no-edit "$$sha" && git push -q "https://x-access-token:$(GHTOKEN)@github.com/$(REPO).git" HEAD:main; exit 1; \
 	fi
