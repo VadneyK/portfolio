@@ -27,7 +27,8 @@ The page is one static HTML file per language, with no tracking and no sign-up. 
 - The Gospel Experience, Japanese edition: putting an online Gospel Experience made by a member of his church into Japanese. Written materials translated, videos in progress
 - Kougo-yaku Japanese and Greek alignment: a machine draft of word links used in the Open Word Study Workspace; only a small sample checked by a person
 - Dwight T. Uchida scrapbook, UC Berkeley Bancroft Library (2019 to 2021): translated part of a scrapbook by Japanese American internees
-- Japanese is his other native language. Beginner in Biblical Hebrew; no formal Greek coursework yet
+- Native bilingual in Japanese and English: born in Aichi, Japan, grew up in Los Angeles, summers at public school in Owariasahi, Aichi. Beginner in Biblical Hebrew; no formal Greek coursework yet; has not served on a mission team in Japan
+- The whole section, to share: https://vadneyk.github.io/portfolio/#translations
 
 ## Work
 
