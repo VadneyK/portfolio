@@ -26,5 +26,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+      # The uploaded artifact is sometimes not listed yet when the deploy step asks for it
+      # (two of five deploys on 2026-12-14 failed with "No artifacts named github-pages").
+      # So the first try may fail, and a second try runs after a short wait.
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
