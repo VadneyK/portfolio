@@ -1,6 +1,6 @@
 # Kentaro Vadney: bivocational minister and engineer
 
-> The personal page of Kentaro Vadney (バドニー賢太郎). He is a member of Acts 2 Network in Berkeley, a Southern Baptist network of churches, where he serves unpaid with the middle school ministry and helps with college and elementary ministries. During the day he is Head of Engineering at Veru365. Outside work hours he builds free, open source Bible tools under the name Open Scripture Systems and does volunteer Bible translation review.
+> The personal page of Kentaro Vadney (バドニー賢太郎). He is a member of Acts 2 Network in Berkeley, a Southern Baptist network of churches, where he serves with the middle school ministry and helps with college and elementary ministries. During the day he is Head of Engineering at Veru365. Outside work hours he builds free, open source Bible tools under the name Open Scripture Systems and does volunteer Bible translation review.
 
 The page is one static HTML file per language, with no tracking and no sign-up. English and Japanese carry the same content. His name in Japanese is written バドニー賢太郎.
 
@@ -11,7 +11,7 @@ The page is one static HTML file per language, with no tracking and no sign-up. 
 
 ## Ministry
 
-- Member of [Acts 2 Network](https://acts2.network), Berkeley ([statement of faith](https://acts2.network/about/statement-of-faith)). Middle school ministry staff since July 2026, elementary ministry staff since May 2026, college ministry helper July 2024 to April 2025. All unpaid
+- Member of [Acts 2 Network](https://acts2.network), Berkeley ([statement of faith](https://acts2.network/about/statement-of-faith)). Middle school ministry staff since July 2026, elementary ministry staff since May 2026, college ministry helper July 2024 to April 2025.
 - The way of life he tries to keep is his church's: [Way of Life](https://acts2.network/way-of-life)
 
 ## Open Scripture Systems (volunteer, outside work hours; a volunteer group on GitHub, not a company)
