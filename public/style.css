@@ -1,6 +1,9 @@
 /* Kentaro Vadney: one reading column on washi paper.
    藍 indigo ink, 朱 vermilion for the seal. The opening statement, set in Mincho,
-   is the one loud thing on the page; everything after it stays quiet. */
+   is the one loud thing on the page; everything after it stays quiet.
+   Motion: the seal is pressed once on load, a brush stroke is drawn under each heading as it
+   scrolls in, and a hairline in the header shows how far you have read. All of it is
+   transform and opacity only (no layout shift) and all of it is off under reduced motion. */
 :root {
   --paper: #f6f1e7;
   --card: #fffdf8;
@@ -49,7 +52,7 @@ p { margin: 0 0 1em; }
 .skip:focus { left: 12px; top: 12px; background: var(--card); padding: 8px 12px; z-index: 10; }
 
 /* Header */
-.top { border-bottom: 1px solid var(--line); background: var(--paper); }
+.top { position: relative; border-bottom: 1px solid var(--line); background: var(--paper); }
 .top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 14px; padding-bottom: 14px; }
 .name { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); text-decoration: none; }
 .name:hover { color: var(--ink); }
@@ -112,4 +115,62 @@ h3 a:hover { color: var(--shu); }
 
 .foot { margin-top: clamp(64px, 9vw, 112px); padding-top: 24px; padding-bottom: 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 .foot p { margin: 4px 0; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Try it: one verse in three languages. Words are buttons; the chosen word lights up in each line. */
+.verse { max-width: 46rem; margin: 30px 0 0; padding: 22px 24px 20px; background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--shu); border-radius: 6px; }
+.verse figcaption { display: grid; gap: 2px; margin-bottom: 16px; }
+.verse figcaption span { color: var(--muted); font-size: 0.95rem; }
+.verse .line { display: grid; gap: 2px 18px; margin: 0; padding: 10px 0; border-top: 1px solid var(--line); }
+@media (min-width: 620px) { .verse .line { grid-template-columns: 6.5rem minmax(0, 1fr); align-items: baseline; } }
+.verse .lbl { color: var(--muted); font-size: 0.85rem; }
+.verse .txt { font: 500 1.3rem/1.9 var(--mincho); }
+.verse .line[lang="grc"] .txt { font-family: "Gentium Plus", "GFS Didot", "New Athena Unicode", "Times New Roman", Times, Georgia, serif; font-weight: 400; font-size: 1.4rem; letter-spacing: 0; }
+.verse .line[lang="ja"] .txt { line-height: 2.3; letter-spacing: 0.04em; }
+.verse .w { font: inherit; color: inherit; letter-spacing: inherit; background: transparent; border: 0; border-bottom: 2px dotted color-mix(in srgb, var(--indigo) 55%, transparent); border-radius: 3px; padding: 2px 3px; margin: 0; min-height: 32px; cursor: pointer; transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease; }
+.verse .w:focus-visible { outline: 3px solid var(--shu); outline-offset: 2px; }
+.verse .w.on { background: var(--shu); color: var(--shu-ink); border-bottom-color: var(--shu); }
+.verse .w.on rt { color: var(--shu-ink); }
+.verse rt { font: 400 0.5em/1 var(--sans); color: var(--muted); }
+.verse .gloss { margin: 0; padding: 12px 0 0; border-top: 1px solid var(--line); min-height: 3.2em; font-weight: 600; color: var(--indigo); }
+.verse .aside { margin-top: 6px; font-size: 0.88rem; }
+
+/* Hover and focus: things you can open answer the pointer */
+.pair .item { transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease; }
+.pair .item:hover, .pair .item:focus-within { transform: translateY(-3px); border-top-color: var(--shu); box-shadow: 0 10px 24px -18px color-mix(in srgb, var(--ink) 70%, transparent); }
+.roles li { transition: background-color 0.2s ease; }
+.roles li:hover { background: color-mix(in srgb, var(--card) 80%, transparent); }
+.btn, .lang, .top nav a { transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease; }
+.portrait img { transition: transform 0.5s cubic-bezier(.2,.7,.2,1); }
+.portrait:hover img { transform: rotate(-1.2deg) scale(1.015); }
+
+/* Brush stroke under each section heading */
+h2 { position: relative; padding-bottom: 12px; }
+h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 3.2rem; height: 3px; border-radius: 2px; background: var(--shu); transform-origin: left center; }
+
+/* EN and 日本語 cross-fade instead of a hard page swap, where the browser can */
+@view-transition { navigation: auto; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* On load: the seal is pressed, then the opening lines settle */
+  .seal-sm { animation: stamp 0.55s cubic-bezier(.2,1.4,.4,1) 0.15s both; }
+  .creed { animation: settle 0.6s ease-out 0.1s both; }
+  .statement { animation: settle 0.7s ease-out 0.22s both; }
+  .hero .links, .portrait { animation: settle 0.7s ease-out 0.4s both; }
+  @keyframes stamp { from { opacity: 0; transform: rotate(-16deg) scale(1.9); } 60% { opacity: 1; } to { opacity: 1; transform: rotate(-4deg) scale(1); } }
+  @keyframes settle { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+  /* On scroll, only where the browser can tie animation to the viewport without script.
+     Elsewhere everything is simply there. */
+  @supports (animation-timeline: view()) {
+    main > section:not(.hero) h2::after { animation: stroke linear both; animation-timeline: view(); animation-range: entry 10% entry 90%; }
+    main > section:not(.hero) > :not(h2) { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 40%; }
+    @keyframes stroke { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes rise { from { transform: translateY(18px); } to { transform: none; } }
+    .top::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--shu); transform-origin: left center; animation: read linear both; animation-timeline: scroll(root); }
+    @keyframes read { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
