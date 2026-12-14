@@ -17,7 +17,7 @@ The page is one static HTML file per language, with no tracking and no sign-up. 
 ## Open Scripture Systems (volunteer, outside work hours; a volunteer group on GitHub, not a company)
 
 - [Open Scripture Systems](https://open-scripture-systems.github.io/): free and open Bible tools that began with Japanese, with no accounts, cookies or analytics
-- [Gospelingo](https://open-scripture-systems.github.io/learn/): learn a language with the Gospel. Japanese first. Beta, not yet checked by a native speaker
+- [Gospelingo](https://open-scripture-systems.github.io/learn/): learn a language with the Gospel. Japanese first. Beta, under construction
 - [Open Word (みんなのみことば)](https://open-scripture-systems.github.io/workshop/): free Greek and Hebrew Bible study tools. A prototype. Not affiliated with any Bible publisher or Bible software company
 - [Source code](https://github.com/open-scripture-systems) and [every source and its licence](https://open-scripture-systems.github.io/sources/)
 
